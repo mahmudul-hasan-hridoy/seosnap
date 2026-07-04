@@ -1,8 +1,8 @@
 {
   "baseUrl": "https://tool365.vercel.app/",
-  "startedAt": "2026-07-04T03:48:31.259Z",
-  "finishedAt": "2026-07-04T03:48:37.810Z",
-  "durationMs": 6551,
+  "startedAt": "2026-07-04T09:45:02.674Z",
+  "finishedAt": "2026-07-04T09:45:13.391Z",
+  "durationMs": 10717,
   "pagesCrawled": 63,
   "pagesFailed": 0,
   "maxDepth": 5,
@@ -932,7 +932,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 48
+      "loadTimeMs": 500
     },
     {
       "url": "https://tool365.vercel.app/about",
@@ -1270,7 +1270,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 33
+      "loadTimeMs": 62
     },
     {
       "url": "https://tool365.vercel.app/category/text",
@@ -1558,7 +1558,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 40
+      "loadTimeMs": 304
     },
     {
       "url": "https://tool365.vercel.app/tools/word-counter",
@@ -1848,7 +1848,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 51
+      "loadTimeMs": 291
     },
     {
       "url": "https://tool365.vercel.app/tools/case-converter",
@@ -2142,7 +2142,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 12
+      "loadTimeMs": 34
     },
     {
       "url": "https://tool365.vercel.app/tools/whitespace-remover",
@@ -2437,7 +2437,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 57
+      "loadTimeMs": 323
     },
     {
       "url": "https://tool365.vercel.app/tools/prompt-optimizer",
@@ -2727,7 +2727,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 13
+      "loadTimeMs": 325
     },
     {
       "url": "https://tool365.vercel.app/category/image",
@@ -3092,7 +3092,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 59
+      "loadTimeMs": 297
     },
     {
       "url": "https://tool365.vercel.app/tools/image-compressor",
@@ -3376,7 +3376,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 52
+      "loadTimeMs": 347
     },
     {
       "url": "https://tool365.vercel.app/tools/image-color-picker",
@@ -3670,7 +3670,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 33
+      "loadTimeMs": 354
     },
     {
       "url": "https://tool365.vercel.app/tools/image-color-extractor",
@@ -3966,7 +3966,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 38
+      "loadTimeMs": 364
     },
     {
       "url": "https://tool365.vercel.app/tools/favicon-generator",
@@ -4264,7 +4264,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 25
+      "loadTimeMs": 353
     },
     {
       "url": "https://tool365.vercel.app/tools/android-icon-generator",
@@ -4548,7 +4548,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 50
+      "loadTimeMs": 303
     },
     {
       "url": "https://tool365.vercel.app/tools/png-to-jpg-converter",
@@ -4832,7 +4832,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 70
+      "loadTimeMs": 362
     },
     {
       "url": "https://tool365.vercel.app/tools/jpg-to-png-converter",
@@ -5116,7 +5116,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 12
+      "loadTimeMs": 284
     },
     {
       "url": "https://tool365.vercel.app/tools/webp-to-png-converter",
@@ -5400,7 +5400,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 37
+      "loadTimeMs": 14
     },
     {
       "url": "https://tool365.vercel.app/tools/svg-to-png-converter",
@@ -5700,7 +5700,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 35
+      "loadTimeMs": 449
     },
     {
       "url": "https://tool365.vercel.app/tools/youtube-thumbnail-grabber",
@@ -5995,7 +5995,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 48
+      "loadTimeMs": 339
     },
     {
       "url": "https://tool365.vercel.app/tools/code-to-image-converter",
@@ -6279,7 +6279,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 209
+      "loadTimeMs": 53
     },
     {
       "url": "https://tool365.vercel.app/category/pdf",
@@ -6540,7 +6540,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 9
+      "loadTimeMs": 345
     },
     {
       "url": "https://tool365.vercel.app/tools/pdf-merge",
@@ -6805,7 +6805,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 38
+      "loadTimeMs": 41
     },
     {
       "url": "https://tool365.vercel.app/category/seo",
@@ -7082,7 +7082,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 22
+      "loadTimeMs": 31
     },
     {
       "url": "https://tool365.vercel.app/tools/meta-generator",
@@ -7372,7 +7372,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 63
+      "loadTimeMs": 36
     },
     {
       "url": "https://tool365.vercel.app/tools/meta-validator",
@@ -7653,7 +7653,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 27
+      "loadTimeMs": 42
     },
     {
       "url": "https://tool365.vercel.app/tools/qr-generator",
@@ -7937,7 +7937,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 58
+      "loadTimeMs": 252
     },
     {
       "url": "https://tool365.vercel.app/category/social",
@@ -8225,7 +8225,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 15
+      "loadTimeMs": 26
     },
     {
       "url": "https://tool365.vercel.app/tools/instagram-video-downloader",
@@ -8513,7 +8513,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 44
+      "loadTimeMs": 68
     },
     {
       "url": "https://tool365.vercel.app/tools/facebook-video-downloader",
@@ -8801,7 +8801,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 20
+      "loadTimeMs": 272
     },
     {
       "url": "https://tool365.vercel.app/tools/twitter-video-downloader",
@@ -9089,7 +9089,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 52
+      "loadTimeMs": 303
     },
     {
       "url": "https://tool365.vercel.app/tools/tweet-generator",
@@ -9389,7 +9389,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 29
+      "loadTimeMs": 397
     },
     {
       "url": "https://tool365.vercel.app/category/design",
@@ -9688,7 +9688,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 14
+      "loadTimeMs": 285
     },
     {
       "url": "https://tool365.vercel.app/tools/css-glassmorphism-generator",
@@ -9979,7 +9979,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 38
+      "loadTimeMs": 16
     },
     {
       "url": "https://tool365.vercel.app/tools/css-box-shadow-generator",
@@ -10263,7 +10263,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 22
+      "loadTimeMs": 305
     },
     {
       "url": "https://tool365.vercel.app/tools/css-gradient-generator",
@@ -10547,7 +10547,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 27
+      "loadTimeMs": 278
     },
     {
       "url": "https://tool365.vercel.app/tools/color-shades-generator",
@@ -10838,7 +10838,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 18
+      "loadTimeMs": 342
     },
     {
       "url": "https://tool365.vercel.app/tools/svg-blob-generator",
@@ -11122,7 +11122,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 59
+      "loadTimeMs": 35
     },
     {
       "url": "https://tool365.vercel.app/category/code",
@@ -11487,7 +11487,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 41
+      "loadTimeMs": 353
     },
     {
       "url": "https://tool365.vercel.app/tools/javascript-formatter",
@@ -11771,7 +11771,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 28
+      "loadTimeMs": 366
     },
     {
       "url": "https://tool365.vercel.app/tools/html-formatter",
@@ -12062,7 +12062,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 18
+      "loadTimeMs": 21
     },
     {
       "url": "https://tool365.vercel.app/tools/css-formatter",
@@ -12353,7 +12353,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 22
+      "loadTimeMs": 333
     },
     {
       "url": "https://tool365.vercel.app/tools/json-formatter",
@@ -12643,7 +12643,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 68
+      "loadTimeMs": 312
     },
     {
       "url": "https://tool365.vercel.app/tools/sql-beautifier",
@@ -12939,7 +12939,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 30
+      "loadTimeMs": 61
     },
     {
       "url": "https://tool365.vercel.app/tools/html-minifier",
@@ -13230,7 +13230,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 34
+      "loadTimeMs": 43
     },
     {
       "url": "https://tool365.vercel.app/tools/javascript-minifier",
@@ -13521,7 +13521,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 38
+      "loadTimeMs": 343
     },
     {
       "url": "https://tool365.vercel.app/tools/css-minifier",
@@ -13805,7 +13805,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 13
+      "loadTimeMs": 55
     },
     {
       "url": "https://tool365.vercel.app/tools/json-minifier",
@@ -14095,7 +14095,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 47
+      "loadTimeMs": 315
     },
     {
       "url": "https://tool365.vercel.app/tools/regex-tester",
@@ -14379,7 +14379,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 11
+      "loadTimeMs": 332
     },
     {
       "url": "https://tool365.vercel.app/tools/cron-builder",
@@ -14663,7 +14663,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 37
+      "loadTimeMs": 408
     },
     {
       "url": "https://tool365.vercel.app/category/converters",
@@ -14951,7 +14951,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 27
+      "loadTimeMs": 266
     },
     {
       "url": "https://tool365.vercel.app/tools/base64-encoder-decoder",
@@ -15241,7 +15241,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 18
+      "loadTimeMs": 301
     },
     {
       "url": "https://tool365.vercel.app/tools/url-encoder-decoder",
@@ -15531,7 +15531,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 31
+      "loadTimeMs": 17
     },
     {
       "url": "https://tool365.vercel.app/tools/timestamp-converter",
@@ -15765,7 +15765,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 47
+      "loadTimeMs": 304
     },
     {
       "url": "https://tool365.vercel.app/tools/json-to-typescript-converter",
@@ -16049,7 +16049,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 28
+      "loadTimeMs": 322
     },
     {
       "url": "https://tool365.vercel.app/category/security",
@@ -16348,7 +16348,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 23
+      "loadTimeMs": 33
     },
     {
       "url": "https://tool365.vercel.app/tools/jwt-encoder-decoder",
@@ -16639,7 +16639,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 42
+      "loadTimeMs": 294
     },
     {
       "url": "https://tool365.vercel.app/tools/password-generator",
@@ -16929,7 +16929,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 31
+      "loadTimeMs": 269
     },
     {
       "url": "https://tool365.vercel.app/tools/jwt-secret-generator",
@@ -17224,7 +17224,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 32
+      "loadTimeMs": 544
     },
     {
       "url": "https://tool365.vercel.app/tools/uuid-generator",
@@ -17508,7 +17508,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 43
+      "loadTimeMs": 343
     },
     {
       "url": "https://tool365.vercel.app/tools/sha256-hash-generator",
@@ -17792,7 +17792,7 @@
       ],
       "issues": [],
       "performance": null,
-      "loadTimeMs": 13
+      "loadTimeMs": 321
     },
     {
       "url": "https://tool365.vercel.app/request-tool",
@@ -18034,7 +18034,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 23
+      "loadTimeMs": 281
     },
     {
       "url": "https://tool365.vercel.app/contact",
@@ -18318,7 +18318,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 28
+      "loadTimeMs": 295
     },
     {
       "url": "https://tool365.vercel.app/privacy",
@@ -18673,7 +18673,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 20
+      "loadTimeMs": 27
     },
     {
       "url": "https://tool365.vercel.app/terms",
@@ -19003,7 +19003,7 @@
         }
       ],
       "performance": null,
-      "loadTimeMs": 11
+      "loadTimeMs": 22
     }
   ],
   "brokenLinks": [],

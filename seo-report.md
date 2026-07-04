@@ -1,8 +1,8 @@
-# SEO Audit: https://tool365.vercel.app/
+# seosnap: https://tool365.vercel.app/
 
-> Generated Sat, 04 Jul 2026 03:48:37 GMT
+> Generated Sat, 04 Jul 2026 09:45:13 GMT
 
-Crawled **63** page(s) in **6.6s**.
+Crawled **63** page(s) in **10.7s**.
 
 ## Summary
 
@@ -42,7 +42,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/timestamp-converter`
 
-*HTTP 200 · 47 ms · 55 words*
+*HTTP 200 · 304 ms · 55 words*
 
 **Issues:** 1 error, 1 info
 
@@ -51,7 +51,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/about`
 
-*HTTP 200 · 33 ms · 400 words*
+*HTTP 200 · 62 ms · 400 words*
 
 **Issues:** 2 warnings, 1 info
 
@@ -61,7 +61,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/whitespace-remover`
 
-*HTTP 200 · 57 ms · 313 words*
+*HTTP 200 · 323 ms · 313 words*
 
 **Issues:** 1 warning
 
@@ -69,7 +69,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/image-color-extractor`
 
-*HTTP 200 · 38 ms · 235 words*
+*HTTP 200 · 364 ms · 235 words*
 
 **Issues:** 1 warning, 1 info
 
@@ -78,7 +78,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/favicon-generator`
 
-*HTTP 200 · 25 ms · 649 words*
+*HTTP 200 · 353 ms · 649 words*
 
 **Issues:** 1 warning
 
@@ -86,7 +86,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/youtube-thumbnail-grabber`
 
-*HTTP 200 · 48 ms · 356 words*
+*HTTP 200 · 339 ms · 356 words*
 
 **Issues:** 1 warning
 
@@ -94,7 +94,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/css-glassmorphism-generator`
 
-*HTTP 200 · 38 ms · 340 words*
+*HTTP 200 · 16 ms · 340 words*
 
 **Issues:** 1 warning
 
@@ -102,7 +102,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/color-shades-generator`
 
-*HTTP 200 · 18 ms · 336 words*
+*HTTP 200 · 342 ms · 336 words*
 
 **Issues:** 1 warning
 
@@ -110,7 +110,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/html-formatter`
 
-*HTTP 200 · 18 ms · 334 words*
+*HTTP 200 · 21 ms · 334 words*
 
 **Issues:** 1 warning
 
@@ -118,7 +118,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/css-formatter`
 
-*HTTP 200 · 22 ms · 315 words*
+*HTTP 200 · 333 ms · 315 words*
 
 **Issues:** 1 warning
 
@@ -126,7 +126,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/sql-beautifier`
 
-*HTTP 200 · 30 ms · 184 words*
+*HTTP 200 · 61 ms · 184 words*
 
 **Issues:** 1 warning, 1 info
 
@@ -135,7 +135,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/html-minifier`
 
-*HTTP 200 · 34 ms · 309 words*
+*HTTP 200 · 43 ms · 309 words*
 
 **Issues:** 1 warning
 
@@ -143,7 +143,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/javascript-minifier`
 
-*HTTP 200 · 38 ms · 316 words*
+*HTTP 200 · 343 ms · 316 words*
 
 **Issues:** 1 warning
 
@@ -151,7 +151,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/jwt-encoder-decoder`
 
-*HTTP 200 · 42 ms · 548 words*
+*HTTP 200 · 294 ms · 548 words*
 
 **Issues:** 1 warning
 
@@ -159,7 +159,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/jwt-secret-generator`
 
-*HTTP 200 · 32 ms · 727 words*
+*HTTP 200 · 544 ms · 727 words*
 
 **Issues:** 1 warning
 
@@ -167,7 +167,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/request-tool`
 
-*HTTP 200 · 23 ms · 116 words*
+*HTTP 200 · 281 ms · 116 words*
 
 **Issues:** 1 warning, 2 info
 
@@ -177,7 +177,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/contact`
 
-*HTTP 200 · 28 ms · 83 words*
+*HTTP 200 · 295 ms · 83 words*
 
 **Issues:** 1 warning, 2 info
 
@@ -187,7 +187,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/privacy`
 
-*HTTP 200 · 20 ms · 685 words*
+*HTTP 200 · 27 ms · 685 words*
 
 **Issues:** 1 warning, 1 info
 
@@ -196,7 +196,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/terms`
 
-*HTTP 200 · 11 ms · 717 words*
+*HTTP 200 · 22 ms · 717 words*
 
 **Issues:** 1 warning, 1 info
 
@@ -205,7 +205,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/word-counter`
 
-*HTTP 200 · 51 ms · 190 words*
+*HTTP 200 · 291 ms · 190 words*
 
 **Issues:** 1 info
 
@@ -213,7 +213,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/case-converter`
 
-*HTTP 200 · 12 ms · 182 words*
+*HTTP 200 · 34 ms · 182 words*
 
 **Issues:** 1 info
 
@@ -221,7 +221,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/prompt-optimizer`
 
-*HTTP 200 · 13 ms · 247 words*
+*HTTP 200 · 325 ms · 247 words*
 
 **Issues:** 1 info
 
@@ -229,7 +229,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/image-color-picker`
 
-*HTTP 200 · 33 ms · 267 words*
+*HTTP 200 · 354 ms · 267 words*
 
 **Issues:** 1 info
 
@@ -237,7 +237,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/category/pdf`
 
-*HTTP 200 · 9 ms · 242 words*
+*HTTP 200 · 345 ms · 242 words*
 
 **Issues:** 1 info
 
@@ -245,7 +245,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/pdf-merge`
 
-*HTTP 200 · 38 ms · 297 words*
+*HTTP 200 · 41 ms · 297 words*
 
 **Issues:** 1 info
 
@@ -253,7 +253,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/meta-generator`
 
-*HTTP 200 · 63 ms · 287 words*
+*HTTP 200 · 36 ms · 287 words*
 
 **Issues:** 1 info
 
@@ -261,7 +261,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/json-formatter`
 
-*HTTP 200 · 68 ms · 224 words*
+*HTTP 200 · 312 ms · 224 words*
 
 **Issues:** 1 info
 
@@ -269,7 +269,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/json-minifier`
 
-*HTTP 200 · 47 ms · 293 words*
+*HTTP 200 · 315 ms · 293 words*
 
 **Issues:** 1 info
 
@@ -277,7 +277,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/base64-encoder-decoder`
 
-*HTTP 200 · 18 ms · 274 words*
+*HTTP 200 · 301 ms · 274 words*
 
 **Issues:** 1 info
 
@@ -285,7 +285,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/url-encoder-decoder`
 
-*HTTP 200 · 31 ms · 210 words*
+*HTTP 200 · 17 ms · 210 words*
 
 **Issues:** 1 info
 
@@ -293,7 +293,7 @@ Crawled **63** page(s) in **6.6s**.
 
 ### `https://tool365.vercel.app/tools/password-generator`
 
-*HTTP 200 · 31 ms · 258 words*
+*HTTP 200 · 269 ms · 258 words*
 
 **Issues:** 1 info
 
@@ -338,4 +338,4 @@ Crawled **63** page(s) in **6.6s**.
 
 ---
 
-*Generated by **seo\-audit\-cli** · https://tool365.vercel.app/ · Sat, 04 Jul 2026 03:48:37 GMT*
+*Generated by **seosnap** · https://tool365.vercel.app/ · Sat, 04 Jul 2026 09:45:13 GMT*
