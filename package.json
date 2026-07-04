@@ -1,10 +1,10 @@
 {
-  "name": "seo-audit-cli",
-  "version": "0.2.0",
-  "description": "Crawl a website and audit it for on-page, technical, link, and performance SEO issues from the command line.",
+  "name": "seosnap",
+  "version": "0.3.0",
+  "description": "Snap a full SEO picture of any website — on-page, technical, links, and performance — right from your terminal.",
   "type": "module",
   "bin": {
-    "seo-audit": "./dist/cli.js"
+    "seosnap": "./dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

@@ -131,7 +131,7 @@ function printBrokenLinks(report: AuditReport): void {
  */
 export function printReport(report: AuditReport, quiet = false): void {
   console.log("");
-  console.log(kleur.bold(`SEO Audit: ${report.baseUrl}`));
+  console.log(kleur.bold(`seosnap: ${report.baseUrl}`));
   console.log(kleur.dim(`Crawled ${report.pagesCrawled} page(s) in ${(report.durationMs / 1000).toFixed(1)}s`));
   console.log("");
 

@@ -16,16 +16,16 @@ const SEVERITY_RANK: Record<Severity | "none", number> = { none: 0, info: 1, war
 const program = new Command();
 
 program
-  .name("seo-audit")
-  .description("Crawl a website and audit it for on-page, technical, link, and performance SEO issues.")
-  .version("0.2.0");
+  .name("seosnap")
+  .description("Snap a full SEO picture of any website — on-page, technical, links, and performance.")
+  .version("0.3.0");
 
 program
   .command("init")
-  .description("Create a seoaudit.config.json file with sensible defaults in the current directory")
+  .description("Create a seosnap.config.json file with sensible defaults in the current directory")
   .option("-f, --force", "Overwrite an existing config file")
   .action(async (opts) => {
-    const path = resolve(process.cwd(), "seoaudit.config.json");
+    const path = resolve(process.cwd(), "seosnap.config.json");
     const existing = await findConfigFile();
     if (existing && !opts.force) {
       console.error(kleur.yellow(`A config file already exists at ${existing}. Use --force to overwrite.`));
@@ -54,7 +54,7 @@ program
   .option("--html <path>", "Write an HTML report to this path")
   .option("--markdown <path>", "Write a Markdown report to this path (handy for CI job summaries)")
   .option("--github-annotations", "Emit GitHub Actions ::error::/::warning:: workflow commands for each issue")
-  .option("--config <path>", "Path to a config file (defaults to seoaudit.config.json / .seoauditrc.json in cwd)")
+  .option("--config <path>", "Path to a config file (defaults to seosnap.config.json / .seosnaprc.json in cwd)")
   .option("--user-agent <ua>", "Custom User-Agent string")
   .action(async (url: string | undefined, opts) => {
     if (!url) {

@@ -2,13 +2,13 @@ import { readFile, writeFile, access } from "node:fs/promises";
 import { resolve } from "node:path";
 import type { AuditConfig } from "./types/index.js";
 
-export const CONFIG_FILENAMES = ["seoaudit.config.json", ".seoauditrc.json", ".seoauditrc"];
+export const CONFIG_FILENAMES = ["seosnap.config.json", ".seosnaprc.json", ".seosnaprc"];
 
 export const DEFAULT_CONFIG: AuditConfig = {
   maxDepth: 2,
   maxPages: 50,
   concurrency: 5,
-  userAgent: "seo-audit-cli/0.2 (+https://github.com/)",
+  userAgent: "seosnap/0.3 (+https://github.com/)",
   respectRobots: true,
   timeoutMs: 15000,
   runLighthouse: true,
@@ -54,7 +54,7 @@ export function mergeConfig(
 
 export async function writeDefaultConfigFile(path: string): Promise<void> {
   const template = {
-    $schema: "https://raw.githubusercontent.com/anthropics/seo-audit-cli/main/schema.json",
+    $schema: "https://raw.githubusercontent.com/seosnap/seosnap/main/schema.json",
     maxDepth: DEFAULT_CONFIG.maxDepth,
     maxPages: DEFAULT_CONFIG.maxPages,
     concurrency: DEFAULT_CONFIG.concurrency,
