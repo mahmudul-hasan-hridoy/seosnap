@@ -1,0 +1,276 @@
+- Starting crawl of https://tool365.vercel.app/
+✔ Crawled 65 page(s) in 18.1s
+
+SEO Audit: https://tool365.vercel.app/
+Crawled 65 page(s) in 18.1s
+
+[90m┌─────────────────────────────[39m[90m┬───────┐[39m
+[90m│[39m[1m Metric                      [22m[90m│[39m[1m Value [22m[90m│[39m
+[90m├─────────────────────────────[39m[90m┼───────┤[39m
+[90m│[39m Errors                      [90m│[39m 1     [90m│[39m
+[90m├─────────────────────────────[39m[90m┼───────┤[39m
+[90m│[39m Warnings                    [90m│[39m 19    [90m│[39m
+[90m├─────────────────────────────[39m[90m┼───────┤[39m
+[90m│[39m Info                        [90m│[39m 22    [90m│[39m
+[90m├─────────────────────────────[39m[90m┼───────┤[39m
+[90m│[39m Pages failed to load        [90m│[39m 0     [90m│[39m
+[90m├─────────────────────────────[39m[90m┼───────┤[39m
+[90m│[39m Broken links                [90m│[39m 0     [90m│[39m
+[90m├─────────────────────────────[39m[90m┼───────┤[39m
+[90m│[39m Duplicate titles            [90m│[39m 0     [90m│[39m
+[90m├─────────────────────────────[39m[90m┼───────┤[39m
+[90m│[39m Duplicate meta descriptions [90m│[39m 0     [90m│[39m
+[90m├─────────────────────────────[39m[90m┼───────┤[39m
+[90m│[39m Avg. Lighthouse Performance [90m│[39m n/a   [90m│[39m
+[90m├─────────────────────────────[39m[90m┼───────┤[39m
+[90m│[39m Avg. Lighthouse SEO         [90m│[39m n/a   [90m│[39m
+[90m└─────────────────────────────[39m[90m┴───────┘[39m
+
+Technical SEO
+[90m┌────────────────────────[39m[90m┬───────────────────────────────────────────────┐[39m
+[90m│[39m[1m Check                  [22m[90m│[39m[1m Result                                        [22m[90m│[39m
+[90m├────────────────────────[39m[90m┼───────────────────────────────────────────────┤[39m
+[90m│[39m HTTPS                  [90m│[39m yes                                           [90m│[39m
+[90m├────────────────────────[39m[90m┼───────────────────────────────────────────────┤[39m
+[90m│[39m robots.txt             [90m│[39m found (https://tool365.vercel.app/robots.txt) [90m│[39m
+[90m├────────────────────────[39m[90m┼───────────────────────────────────────────────┤[39m
+[90m│[39m robots.txt blocks root [90m│[39m no                                            [90m│[39m
+[90m├────────────────────────[39m[90m┼───────────────────────────────────────────────┤[39m
+[90m│[39m sitemap.xml            [90m│[39m found, 63 URLs                                [90m│[39m
+[90m├────────────────────────[39m[90m┼───────────────────────────────────────────────┤[39m
+[90m│[39m llms.txt               [90m│[39m found                                         [90m│[39m
+[90m└────────────────────────[39m[90m┴───────────────────────────────────────────────┘[39m
+
+AI Crawler Access
+[90m┌───────────────────[39m[90m┬─────────┐[39m
+[90m│[39m[1m Agent             [22m[90m│[39m[1m Allowed [22m[90m│[39m
+[90m├───────────────────[39m[90m┼─────────┤[39m
+[90m│[39m GPTBot            [90m│[39m yes     [90m│[39m
+[90m├───────────────────[39m[90m┼─────────┤[39m
+[90m│[39m ChatGPT-User      [90m│[39m yes     [90m│[39m
+[90m├───────────────────[39m[90m┼─────────┤[39m
+[90m│[39m ClaudeBot         [90m│[39m yes     [90m│[39m
+[90m├───────────────────[39m[90m┼─────────┤[39m
+[90m│[39m anthropic-ai      [90m│[39m yes     [90m│[39m
+[90m├───────────────────[39m[90m┼─────────┤[39m
+[90m│[39m PerplexityBot     [90m│[39m yes     [90m│[39m
+[90m├───────────────────[39m[90m┼─────────┤[39m
+[90m│[39m Google-Extended   [90m│[39m yes     [90m│[39m
+[90m├───────────────────[39m[90m┼─────────┤[39m
+[90m│[39m CCBot             [90m│[39m yes     [90m│[39m
+[90m├───────────────────[39m[90m┼─────────┤[39m
+[90m│[39m Applebot-Extended [90m│[39m yes     [90m│[39m
+[90m├───────────────────[39m[90m┼─────────┤[39m
+[90m│[39m Bytespider        [90m│[39m yes     [90m│[39m
+[90m└───────────────────[39m[90m┴─────────┘[39m
+
+Pages
+
+https://tool365.vercel.app/ HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/about HTTP 200
+  WARN  Title is 15 characters; aim for 30-60.
+  WARN  Meta description is 161 characters and may be truncated; aim for 70-160.
+  INFO  Open Graph tags (og:title, og:description, og:image) are incomplete, which may affect social share previews.
+
+https://tool365.vercel.app/category/text HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/word-counter HTTP 200
+  INFO  Page has approximately 190 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/case-converter HTTP 200
+  INFO  Page has approximately 182 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/whitespace-remover HTTP 200
+  WARN  Title is 28 characters; aim for 30-60.
+
+https://tool365.vercel.app/tools/prompt-optimizer HTTP 200
+  INFO  Page has approximately 247 words, which may be considered thin content.
+
+https://tool365.vercel.app/category/image HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/image-compressor HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/image-color-picker HTTP 200
+  INFO  Page has approximately 267 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/image-color-extractor HTTP 200
+  WARN  Title is 63 characters and may be truncated in search results; aim for 30-60.
+  INFO  Page has approximately 235 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/favicon-generator HTTP 200
+  WARN  Title is 62 characters and may be truncated in search results; aim for 30-60.
+
+https://tool365.vercel.app/tools/android-icon-generator HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/png-to-jpg-converter HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/jpg-to-png-converter HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/webp-to-png-converter HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/svg-to-png-converter HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/youtube-thumbnail-grabber HTTP 200
+  WARN  Title is 61 characters and may be truncated in search results; aim for 30-60.
+
+https://tool365.vercel.app/tools/code-to-image-converter HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/category/pdf HTTP 200
+  INFO  Page has approximately 242 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/pdf-merge HTTP 200
+  INFO  Page has approximately 297 words, which may be considered thin content.
+
+https://tool365.vercel.app/category/seo HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/meta-generator HTTP 200
+  INFO  Page has approximately 287 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/meta-validator HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/qr-generator HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/category/social HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/instagram-video-downloader HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/facebook-video-downloader HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/twitter-video-downloader HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/tweet-generator HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/category/design HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/css-glassmorphism-generator HTTP 200
+  WARN  Title is 61 characters and may be truncated in search results; aim for 30-60.
+
+https://tool365.vercel.app/tools/css-box-shadow-generator HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/css-gradient-generator HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/color-shades-generator HTTP 200
+  WARN  Title is 62 characters and may be truncated in search results; aim for 30-60.
+
+https://tool365.vercel.app/tools/svg-blob-generator HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/category/code HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/javascript-formatter HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/html-formatter HTTP 200
+  WARN  Title is 24 characters; aim for 30-60.
+
+https://tool365.vercel.app/tools/css-formatter HTTP 200
+  WARN  Title is 64 characters and may be truncated in search results; aim for 30-60.
+
+https://tool365.vercel.app/tools/json-formatter HTTP 200
+  INFO  Page has approximately 224 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/sql-beautifier HTTP 200
+  WARN  Title is 61 characters and may be truncated in search results; aim for 30-60.
+  INFO  Page has approximately 184 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/html-minifier HTTP 200
+  WARN  Title is 61 characters and may be truncated in search results; aim for 30-60.
+
+https://tool365.vercel.app/tools/javascript-minifier HTTP 200
+  WARN  Title is 65 characters and may be truncated in search results; aim for 30-60.
+
+https://tool365.vercel.app/tools/css-minifier HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/json-minifier HTTP 200
+  INFO  Page has approximately 293 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/regex-tester HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/cron-builder HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/category/converters HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/base64-encoder-decoder HTTP 200
+  INFO  Page has approximately 274 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/url-encoder-decoder HTTP 200
+  INFO  Page has approximately 210 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/timestamp-converter HTTP 200
+  ERROR  Page has no <h1> heading.
+  INFO  Page has approximately 55 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/json-to-typescript-converter HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/category/security HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/jwt-encoder-decoder HTTP 200
+  WARN  Page has 2 <h1> tags; search engines prefer a single primary heading.
+
+https://tool365.vercel.app/tools/password-generator HTTP 200
+  INFO  Page has approximately 258 words, which may be considered thin content.
+
+https://tool365.vercel.app/tools/jwt-secret-generator HTTP 200
+  WARN  Page has 2 <h1> tags; search engines prefer a single primary heading.
+
+https://tool365.vercel.app/tools/uuid-generator HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/tools/sha256-hash-generator HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/request-tool HTTP 200
+  WARN  Title is 24 characters; aim for 30-60.
+  INFO  Page has approximately 116 words, which may be considered thin content.
+  INFO  Open Graph tags (og:title, og:description, og:image) are incomplete, which may affect social share previews.
+
+https://tool365.vercel.app/contact HTTP 200
+  WARN  Title is 20 characters; aim for 30-60.
+  INFO  Page has approximately 83 words, which may be considered thin content.
+  INFO  Open Graph tags (og:title, og:description, og:image) are incomplete, which may affect social share previews.
+
+https://tool365.vercel.app/privacy HTTP 200
+  WARN  Title is 24 characters; aim for 30-60.
+  INFO  Open Graph tags (og:title, og:description, og:image) are incomplete, which may affect social share previews.
+
+https://tool365.vercel.app/terms HTTP 200
+  WARN  Title is 28 characters; aim for 30-60.
+  INFO  Open Graph tags (og:title, og:description, og:image) are incomplete, which may affect social share previews.
+
+https://tool365.vercel.app/sitemap.xml HTTP 200
+  No issues found.
+
+https://tool365.vercel.app/llms.txt HTTP 200
+  No issues found.
+
+JSON report written to /home/runner/workspace/seo-report.json
+HTML report written to /home/runner/workspace/seo-report.html

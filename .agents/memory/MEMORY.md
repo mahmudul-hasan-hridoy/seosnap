@@ -1,0 +1,3 @@
+- [robots-parser import fix](robots-parser-fix.md) — NodeNext moduleResolution breaks `import x from 'robots-parser'`; use `as any` shim + cast to local Robots type.
+- [non-html crawl filter](non-html-crawl-filter.md) — BFS crawler must skip non-HTML extensions (.pdf,.xml,.txt,.js,.css,images,fonts…) via isNonHtmlResource() before queuing; link checker still HEAD-checks them.
+- [reporter escaping rules](reporter-escaping.md) — HTML: all dynamic strings via escapeHtml(). Markdown: mdText() for body, mdCell() for table cells, mdCode() for code spans; apply before interpolation.

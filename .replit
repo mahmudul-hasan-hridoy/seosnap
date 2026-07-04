@@ -1,0 +1,14 @@
+run = "npm run dev"
+modules = ["nodejs-20", "web"]
+hidden = [".config", "package-lock.json", ".next", ".swc"]
+
+[nix]
+channel = "stable-25_05"
+
+
+[deployment]
+run = ["sh", "-c", "npm run dev"]
+deploymentTarget = "cloudrun"
+
+[agent]
+expertMode = true
