@@ -1,0 +1,32 @@
+name: seosnap
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  seosnap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install seosnap
+        run: npm install -g seosnap
+        # Or: npm install && npm run build && npm link, if scanning from this repo
+
+      - name: Run scan
+        run: |
+          seosnap https://example.com \
+            --no-lighthouse \
+            --pages 100 \
+            --fail-on error \
+            --markdown $GITHUB_STEP_SUMMARY \
+            --quiet
+
+      # With --github-annotations (or just running in Actions, which is
+      # auto-detected), issues also show up as inline ::error::/::warning::
+      # annotations in the Actions log and PR Checks tab.

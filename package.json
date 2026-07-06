@@ -1,7 +1,7 @@
 {
   "name": "seosnap",
-  "version": "0.3.0",
-  "description": "Snap a full SEO picture of any website — on-page, technical, links, and performance — right from your terminal.",
+  "version": "1.0.0",
+  "description": "SEO, performance, security and agent readiness scanning, with fixes. Built for AI agents.",
   "type": "module",
   "bin": {
     "seosnap": "./dist/cli.js"
@@ -18,6 +18,7 @@
     "build": "tsc -p tsconfig.json",
     "dev": "tsx src/cli.ts",
     "start": "node dist/cli.js",
+    "prepare": "npm run build",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
@@ -26,7 +27,11 @@
     "crawler",
     "cli",
     "lighthouse",
-    "core-web-vitals"
+    "core-web-vitals",
+    "security",
+    "agent-readiness",
+    "llm",
+    "ai-agents"
   ],
   "license": "MIT",
   "dependencies": {

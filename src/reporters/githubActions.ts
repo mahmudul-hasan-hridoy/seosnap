@@ -7,12 +7,21 @@ import type { AuditReport } from "../types/index.js";
  * https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions
  */
 export function printGithubActionsAnnotations(report: AuditReport): void {
+  for (const issue of report.siteIssues) {
+    if (issue.severity === "info") continue;
+    const command = issue.severity === "error" ? "error" : "warning";
+    const title = encodeAnnotationText(issue.code);
+    const suffix = issue.fix ? ` Fix: ${issue.fix}` : "";
+    const message = encodeAnnotationText(`${report.baseUrl}: ${issue.message}${suffix}`);
+    console.log(`::${command} title=${title}::${message}`);
+  }
   for (const page of report.pages) {
     for (const issue of page.issues) {
       if (issue.severity === "info") continue;
       const command = issue.severity === "error" ? "error" : "warning";
       const title = encodeAnnotationText(issue.code);
-      const message = encodeAnnotationText(`${page.url}: ${issue.message}`);
+      const suffix = issue.fix ? ` Fix: ${issue.fix}` : "";
+      const message = encodeAnnotationText(`${page.url}: ${issue.message}${suffix}`);
       console.log(`::${command} title=${title}::${message}`);
     }
   }

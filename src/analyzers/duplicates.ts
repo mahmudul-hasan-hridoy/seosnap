@@ -5,7 +5,10 @@ import type { DuplicateGroup, PageResult } from "../types/index.js";
  * verbatim. Two+ pages in a group is a duplicate-content signal worth
  * flagging even though it's a site-wide issue rather than a per-page one.
  */
-function findDuplicates(pages: PageResult[], extract: (page: PageResult) => string | null): DuplicateGroup[] {
+function findDuplicates(
+  pages: PageResult[],
+  extract: (page: PageResult) => string | null,
+): DuplicateGroup[] {
   const valueToUrls = new Map<string, string[]>();
 
   for (const page of pages) {
@@ -28,6 +31,8 @@ export function findDuplicateTitles(pages: PageResult[]): DuplicateGroup[] {
   return findDuplicates(pages, (p) => p.onPage?.title ?? null);
 }
 
-export function findDuplicateMetaDescriptions(pages: PageResult[]): DuplicateGroup[] {
+export function findDuplicateMetaDescriptions(
+  pages: PageResult[],
+): DuplicateGroup[] {
   return findDuplicates(pages, (p) => p.onPage?.metaDescription ?? null);
 }

@@ -1,7 +1,10 @@
 import { parseStringPromise } from "xml2js";
 import _robotsParser from "robots-parser";
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-const robotsParser = ((_robotsParser as any).default ?? _robotsParser) as (url: string, robotstxt: string) => import("../types/index.js").Robots;
+const robotsParser = ((_robotsParser as any).default ?? _robotsParser) as (
+  url: string,
+  robotstxt: string,
+) => import("../types/index.js").Robots;
 import { fetchPage } from "../utils/http.js";
 import type { AiCrawlerRule, SiteTechnicalData } from "../types/index.js";
 
@@ -32,7 +35,7 @@ export async function analyzeTechnical(
   userAgent: string,
   timeoutMs: number,
   maxRetries: number,
-  signal?: AbortSignal
+  signal?: AbortSignal,
 ): Promise<SiteTechnicalData> {
   const origin = new URL(baseUrl).origin;
   const robotsUrl = `${origin}/robots.txt`;
@@ -46,7 +49,9 @@ export async function analyzeTechnical(
   if (robotsRes.ok && robotsRes.body) {
     const parsed = robotsParser(robotsUrl, robotsRes.body);
     sitemapUrls = parsed.getSitemaps();
-    disallowsRoot = parsed.isAllowed(origin + "/", userAgent) === false && parsed.isAllowed(origin + "/", "*") === false;
+    disallowsRoot =
+      parsed.isAllowed(origin + "/", userAgent) === false &&
+      parsed.isAllowed(origin + "/", "*") === false;
 
     for (const agent of AI_CRAWLER_AGENTS) {
       const result = parsed.isAllowed(origin + "/", agent);
@@ -99,7 +104,8 @@ export async function analyzeTechnical(
         technical.sitemap.urlCount = parsed.sitemapindex.sitemap.length;
       }
     } catch (err) {
-      technical.sitemap.parseError = err instanceof Error ? err.message : String(err);
+      technical.sitemap.parseError =
+        err instanceof Error ? err.message : String(err);
     }
   }
 
@@ -118,11 +124,15 @@ export async function fetchSitemapUrls(
   maxRetries: number,
   maxUrls: number,
   signal?: AbortSignal,
-  _depth = 0
+  _depth = 0,
 ): Promise<string[]> {
   if (_depth > 3) return []; // guard against pathological sitemap-index recursion
 
-  const res = await fetchPage(sitemapUrl, userAgent, { timeoutMs, maxRetries, signal });
+  const res = await fetchPage(sitemapUrl, userAgent, {
+    timeoutMs,
+    maxRetries,
+    signal,
+  });
   if (!res.ok || !res.body) return [];
 
   try {
@@ -150,7 +160,7 @@ export async function fetchSitemapUrls(
           maxRetries,
           maxUrls - allUrls.length,
           signal,
-          _depth + 1
+          _depth + 1,
         );
         allUrls.push(...childUrls);
       }

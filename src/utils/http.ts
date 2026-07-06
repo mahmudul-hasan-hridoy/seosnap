@@ -14,6 +14,8 @@ export interface FetchResult {
   error: string | null;
   loadTimeMs: number;
   attempts: number;
+  headers: Record<string, string>;
+  setCookieHeaders: string[];
 }
 
 export interface FetchOptions {
@@ -82,6 +84,8 @@ export async function fetchPage(url: string, userAgent: string, opts: FetchOptio
         error: "Aborted",
         loadTimeMs: Date.now() - start,
         attempts: attempt,
+        headers: {},
+        setCookieHeaders: [],
       };
     }
 
@@ -104,6 +108,17 @@ export async function fetchPage(url: string, userAgent: string, opts: FetchOptio
 
       const body = isText ? await res.text() : (await res.arrayBuffer(), null);
 
+      const headers: Record<string, string> = {};
+      res.headers.forEach((value, key) => {
+        headers[key.toLowerCase()] = value;
+      });
+      // getSetCookie() is available on Node's global fetch (undici) since Node 18.14+;
+      // Headers.get('set-cookie') would incorrectly join multiple cookies into one string.
+      const setCookieHeaders =
+        typeof (res.headers as { getSetCookie?: () => string[] }).getSetCookie === "function"
+          ? (res.headers as unknown as { getSetCookie: () => string[] }).getSetCookie()
+          : [];
+
       lastResult = {
         ok: res.ok,
         statusCode: res.status,
@@ -113,6 +128,8 @@ export async function fetchPage(url: string, userAgent: string, opts: FetchOptio
         error: null,
         loadTimeMs: Date.now() - start,
         attempts: attempt,
+        headers,
+        setCookieHeaders,
       };
 
       if (!isRetryable(res.status, false) || attempt > maxRetries) {
@@ -129,6 +146,8 @@ export async function fetchPage(url: string, userAgent: string, opts: FetchOptio
           error: "Aborted",
           loadTimeMs: Date.now() - start,
           attempts: attempt,
+          headers: {},
+          setCookieHeaders: [],
         };
       }
       lastResult = {
@@ -140,6 +159,8 @@ export async function fetchPage(url: string, userAgent: string, opts: FetchOptio
         error: err instanceof Error ? err.message : String(err),
         loadTimeMs: Date.now() - start,
         attempts: attempt,
+        headers: {},
+        setCookieHeaders: [],
       };
     } finally {
       cancel();
@@ -155,20 +176,7 @@ export async function fetchPage(url: string, userAgent: string, opts: FetchOptio
     }
   }
 
-  // Defensive: if maxRetries < 0 no iteration ran; return a safe error result.
-  if (lastResult === null) {
-    return {
-      ok: false,
-      statusCode: null,
-      contentType: null,
-      body: null,
-      redirectedTo: null,
-      error: "No attempt was made (maxRetries must be >= 0)",
-      loadTimeMs: Date.now() - start,
-      attempts: 0,
-    };
-  }
-  return lastResult;
+  return lastResult!;
 }
 
 /** Lightweight HEAD-first check used for link validation (falls back to GET if HEAD isn't allowed). */

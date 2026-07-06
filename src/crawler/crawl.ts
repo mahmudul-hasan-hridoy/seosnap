@@ -1,9 +1,7 @@
 import pLimit from "p-limit";
-import _robotsParser from "robots-parser";
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-const robotsParser = ((_robotsParser as any).default ?? _robotsParser) as (url: string, robotstxt: string) => import("../types/index.js").Robots;
+import robotsParser from "robots-parser";
 import { fetchPage } from "../utils/http.js";
-import { normalizeUrl, isSameHost, getHost, isNonHtmlResource } from "../utils/url.js";
+import { normalizeUrl, isSameHost, getHost } from "../utils/url.js";
 import { auditOnePage } from "./auditPage.js";
 import type { CrawlOptions, PageResult, Robots } from "../types/index.js";
 
@@ -24,7 +22,7 @@ function sleep(ms: number): Promise<void> {
  */
 export async function crawlSite(
   options: CrawlOptions,
-  onProgress?: (visited: number, total: number, currentUrl: string) => void
+  onProgress?: (visited: number, total: number, currentUrl: string) => void,
 ): Promise<PageResult[]> {
   const startUrl = normalizeUrl(options.baseUrl);
   const host = getHost(startUrl);
@@ -51,7 +49,11 @@ export async function crawlSite(
     if (options.signal?.aborted) break;
 
     const batch: QueueItem[] = [];
-    while (queue.length > 0 && batch.length < options.concurrency && visited.size < options.maxPages) {
+    while (
+      queue.length > 0 &&
+      batch.length < options.concurrency &&
+      visited.size < options.maxPages
+    ) {
       const item = queue.shift()!;
       if (visited.has(item.url)) continue;
       visited.add(item.url);
@@ -74,6 +76,7 @@ export async function crawlSite(
               links: [],
               issues: [],
               performance: null,
+              security: null,
               loadTimeMs: null,
             } satisfies PageResult;
           }
@@ -84,7 +87,12 @@ export async function crawlSite(
             await sleep(options.requestDelayMs);
           }
 
-          const result = await auditOnePage(item.url, item.depth, options, robotsRules);
+          const result = await auditOnePage(
+            item.url,
+            item.depth,
+            options,
+            robotsRules,
+          );
 
           if (item.depth < options.maxDepth) {
             for (const link of result.links) {
@@ -92,10 +100,7 @@ export async function crawlSite(
                 link.resolvedUrl &&
                 link.isInternal &&
                 isSameHost(link.resolvedUrl, host) &&
-                !visited.has(link.resolvedUrl) &&
-                // Skip non-HTML resources (PDFs, images, fonts, .xml, .txt, etc.)
-                // They have no on-page SEO data and are validated by the link checker.
-                !isNonHtmlResource(link.resolvedUrl)
+                !visited.has(link.resolvedUrl)
               ) {
                 queue.push({ url: link.resolvedUrl, depth: item.depth + 1 });
               }
@@ -103,8 +108,8 @@ export async function crawlSite(
           }
 
           return result;
-        })
-      )
+        }),
+      ),
     );
 
     results.push(...pageResults);

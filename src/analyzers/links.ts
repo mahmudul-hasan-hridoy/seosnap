@@ -12,7 +12,7 @@ export async function findBrokenLinks(
   timeoutMs: number,
   concurrency: number,
   includeExternal: boolean,
-  signal?: AbortSignal
+  signal?: AbortSignal,
 ): Promise<BrokenLink[]> {
   const linkToPages = new Map<string, Set<string>>();
   const crawledUrls = new Set(pages.map((p) => p.url));
@@ -38,15 +38,22 @@ export async function findBrokenLinks(
     uniqueUrls.map((url) =>
       limit(async () => {
         if (signal?.aborted) return { url, statusCode: null, error: "Aborted" };
-        const { statusCode, error } = await checkLinkStatus(url, userAgent, timeoutMs, signal);
+        const { statusCode, error } = await checkLinkStatus(
+          url,
+          userAgent,
+          timeoutMs,
+          signal,
+        );
         return { url, statusCode, error };
-      })
-    )
+      }),
+    ),
   );
 
   const broken: BrokenLink[] = [];
   for (const result of results) {
-    const isBroken = result.error !== null || (result.statusCode !== null && result.statusCode >= 400);
+    const isBroken =
+      result.error !== null ||
+      (result.statusCode !== null && result.statusCode >= 400);
     if (isBroken) {
       broken.push({
         url: result.url,

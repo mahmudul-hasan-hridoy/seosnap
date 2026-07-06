@@ -1,18 +1,21 @@
-export interface Robots {
-  isAllowed(url: string, userAgent?: string): boolean | undefined;
-  isDisallowed(url: string, userAgent?: string): boolean | undefined;
-  getCrawlDelay(userAgent?: string): number | undefined;
-  getSitemaps(): string[];
-  getPreferredHost(): string | null;
-}
+export type { Robots } from "robots-parser";
 
 export type Severity = "error" | "warning" | "info";
 
+export type IssueCategory =
+  | "seo"
+  | "performance"
+  | "security"
+  | "agent-readiness";
+
 export interface Issue {
   code: string;
+  category: IssueCategory;
   severity: Severity;
   message: string;
   detail?: string;
+  /** Concrete, actionable remediation — what to change and, where useful, how. */
+  fix?: string;
 }
 
 export interface HeadingOutline {
@@ -71,6 +74,49 @@ export interface PerformanceData {
   error?: string;
 }
 
+export interface SecurityHeaderCheck {
+  header: string;
+  present: boolean;
+  value: string | null;
+}
+
+export interface CookieSecurityIssue {
+  name: string;
+  missingSecure: boolean;
+  missingHttpOnly: boolean;
+  missingSameSite: boolean;
+}
+
+export interface ExposedPathCheck {
+  path: string;
+  exposed: boolean;
+  statusCode: number | null;
+}
+
+export interface PageSecurityData {
+  headers: SecurityHeaderCheck[];
+  mixedContentUrls: string[];
+  serverHeaderLeak: string | null;
+  poweredByHeaderLeak: string | null;
+  cookies: CookieSecurityIssue[];
+}
+
+export interface SiteSecurityData {
+  exposedPaths: ExposedPathCheck[];
+  tlsValid: boolean | null;
+}
+
+export interface AgentReadinessData {
+  score: number;
+  hasLlmsTxt: boolean;
+  aiCrawlersAllowedCount: number;
+  aiCrawlersTotalCount: number;
+  hasStructuredData: boolean;
+  cleanSemanticHeadings: boolean;
+  hasCanonical: boolean;
+  textToCodeRatioOk: boolean;
+}
+
 export interface PageResult {
   url: string;
   statusCode: number | null;
@@ -82,6 +128,7 @@ export interface PageResult {
   links: LinkInfo[];
   issues: Issue[];
   performance: PerformanceData | null;
+  security: PageSecurityData | null;
   loadTimeMs: number | null;
 }
 
@@ -133,7 +180,11 @@ export interface AuditReport {
   maxDepth: number;
   pageLimit: number;
   technical: SiteTechnicalData;
+  security: SiteSecurityData;
+  agentReadiness: AgentReadinessData;
   pages: PageResult[];
+  /** Issues that apply to the site as a whole rather than any single crawled page (e.g. exposed sensitive paths). */
+  siteIssues: Issue[];
   brokenLinks: BrokenLink[];
   duplicateTitles: DuplicateGroup[];
   duplicateMetaDescriptions: DuplicateGroup[];
@@ -142,12 +193,32 @@ export interface AuditReport {
     errors: number;
     warnings: number;
     infos: number;
+    byCategory: Record<
+      IssueCategory,
+      { errors: number; warnings: number; infos: number }
+    >;
     avgPerformanceScore: number | null;
     avgSeoScore: number | null;
   };
 }
 
 export type CrawlMode = "links" | "sitemap";
+
+export type OutputFormat =
+  | "console"
+  | "json"
+  | "html"
+  | "markdown"
+  | "text"
+  | "llm"
+  | "xml";
+
+export interface CheckToggles {
+  seo: boolean;
+  performance: boolean;
+  security: boolean;
+  agentReadiness: boolean;
+}
 
 export interface CrawlOptions {
   baseUrl: string;
@@ -162,13 +233,18 @@ export interface CrawlOptions {
   mode: CrawlMode;
   maxRetries: number;
   requestDelayMs: number;
+  checks: CheckToggles;
   signal?: AbortSignal;
 }
 
 export interface AuditConfig extends Omit<CrawlOptions, "baseUrl" | "signal"> {
   failOn: Severity | "none";
   quiet: boolean;
+  formats: OutputFormat[];
   json?: string;
   html?: string;
   markdown?: string;
+  text?: string;
+  llm?: string;
+  xml?: string;
 }

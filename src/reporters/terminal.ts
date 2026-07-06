@@ -14,6 +14,12 @@ function severityLabel(severity: Severity): string {
   return kleur.cyan("INFO");
 }
 
+function scoreColor(score: number): string {
+  if (score >= 80) return kleur.green(String(score));
+  if (score >= 50) return kleur.yellow(String(score));
+  return kleur.red(String(score));
+}
+
 function printSummary(report: AuditReport): void {
   const summaryTable = new Table({ head: ["Metric", "Value"], style: { head: ["bold"] } });
   summaryTable.push(
@@ -28,9 +34,18 @@ function printSummary(report: AuditReport): void {
       "Avg. Lighthouse Performance",
       report.summary.avgPerformanceScore != null ? `${report.summary.avgPerformanceScore}/100` : "n/a",
     ],
-    ["Avg. Lighthouse SEO", report.summary.avgSeoScore != null ? `${report.summary.avgSeoScore}/100` : "n/a"]
+    ["Avg. Lighthouse SEO", report.summary.avgSeoScore != null ? `${report.summary.avgSeoScore}/100` : "n/a"],
+    ["Agent readiness score", scoreColor(report.agentReadiness.score) + "/100"]
   );
   console.log(summaryTable.toString());
+
+  console.log("");
+  console.log(kleur.bold("By category"));
+  const catTable = new Table({ head: ["Category", "Errors", "Warnings", "Info"], style: { head: ["bold"] } });
+  for (const [category, counts] of Object.entries(report.summary.byCategory)) {
+    catTable.push([category, String(counts.errors), String(counts.warnings), String(counts.infos)]);
+  }
+  console.log(catTable.toString());
 }
 
 function printTechnical(report: AuditReport): void {
@@ -60,6 +75,16 @@ function printTechnical(report: AuditReport): void {
     aiTable.push([rule.agent, label]);
   }
   console.log(aiTable.toString());
+}
+
+function printSiteIssues(report: AuditReport): void {
+  if (report.siteIssues.length === 0) return;
+  console.log("");
+  console.log(kleur.bold("Site-wide Issues"));
+  for (const issue of report.siteIssues) {
+    console.log(`  ${severityLabel(issue.severity)}  [${issue.category}]  ${issue.message}`);
+    if (issue.fix) console.log(kleur.dim(`         Fix: ${issue.fix}`));
+  }
 }
 
 function printDuplicates(report: AuditReport): void {
@@ -104,7 +129,8 @@ function printPages(report: AuditReport): void {
       continue;
     }
     for (const issue of page.issues) {
-      console.log(`  ${severityLabel(issue.severity)}  ${issue.message}`);
+      console.log(`  ${severityLabel(issue.severity)}  [${issue.category}]  ${issue.message}`);
+      if (issue.fix) console.log(kleur.dim(`         Fix: ${issue.fix}`));
     }
   }
 }
@@ -131,7 +157,7 @@ function printBrokenLinks(report: AuditReport): void {
  */
 export function printReport(report: AuditReport, quiet = false): void {
   console.log("");
-  console.log(kleur.bold(`seosnap: ${report.baseUrl}`));
+  console.log(kleur.bold(`seosnap — ${report.baseUrl}`));
   console.log(kleur.dim(`Crawled ${report.pagesCrawled} page(s) in ${(report.durationMs / 1000).toFixed(1)}s`));
   console.log("");
 
@@ -139,6 +165,7 @@ export function printReport(report: AuditReport, quiet = false): void {
 
   if (quiet) {
     const problemPages = { ...report, pages: report.pages.filter((p) => p.issues.length > 0) };
+    printSiteIssues(report);
     printDuplicates(report);
     if (problemPages.pages.length > 0) printPages(problemPages);
     printBrokenLinks(report);
@@ -147,6 +174,7 @@ export function printReport(report: AuditReport, quiet = false): void {
   }
 
   printTechnical(report);
+  printSiteIssues(report);
   printDuplicates(report);
   printPages(report);
   printBrokenLinks(report);

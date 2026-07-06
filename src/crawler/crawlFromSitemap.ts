@@ -1,7 +1,5 @@
 import pLimit from "p-limit";
-import _robotsParser from "robots-parser";
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-const robotsParser = ((_robotsParser as any).default ?? _robotsParser) as (url: string, robotstxt: string) => import("../types/index.js").Robots;
+import robotsParser from "robots-parser";
 import { fetchPage } from "../utils/http.js";
 import { fetchSitemapUrls } from "../analyzers/technical.js";
 import { normalizeUrl } from "../utils/url.js";
@@ -20,7 +18,7 @@ function sleep(ms: number): Promise<void> {
  */
 export async function crawlFromSitemap(
   options: CrawlOptions,
-  onProgress?: (visited: number, total: number, currentUrl: string) => void
+  onProgress?: (visited: number, total: number, currentUrl: string) => void,
 ): Promise<PageResult[]> {
   const startUrl = normalizeUrl(options.baseUrl);
   const origin = new URL(startUrl).origin;
@@ -49,12 +47,12 @@ export async function crawlFromSitemap(
     options.timeoutMs,
     options.maxRetries,
     options.maxPages,
-    options.signal
+    options.signal,
   );
 
   if (urls.length === 0) {
     throw new Error(
-      `No URLs found in sitemap at ${sitemapCandidate}. Check the sitemap exists and is reachable, or use --mode links instead.`
+      `No URLs found in sitemap at ${sitemapCandidate}. Check the sitemap exists and is reachable, or use --mode links instead.`,
     );
   }
 
@@ -76,6 +74,7 @@ export async function crawlFromSitemap(
             links: [],
             issues: [],
             performance: null,
+            security: null,
             loadTimeMs: null,
           } satisfies PageResult;
         }
@@ -88,8 +87,8 @@ export async function crawlFromSitemap(
         }
 
         return auditOnePage(url, 0, options, robotsRules);
-      })
-    )
+      }),
+    ),
   );
 
   return results;

@@ -8,7 +8,7 @@ export const DEFAULT_CONFIG: AuditConfig = {
   maxDepth: 2,
   maxPages: 50,
   concurrency: 5,
-  userAgent: "seosnap/0.3 (+https://github.com/)",
+  userAgent: "seosnap/1.0 (+https://github.com/)",
   respectRobots: true,
   timeoutMs: 15000,
   runLighthouse: true,
@@ -16,8 +16,15 @@ export const DEFAULT_CONFIG: AuditConfig = {
   mode: "links",
   maxRetries: 2,
   requestDelayMs: 0,
+  checks: {
+    seo: true,
+    performance: true,
+    security: true,
+    agentReadiness: true,
+  },
   failOn: "error",
   quiet: false,
+  formats: ["console"],
 };
 
 /** Looks for a config file in the current working directory using the conventional filenames. */
@@ -49,12 +56,21 @@ export function mergeConfig(
   fileConfig: Partial<AuditConfig>,
   cliOverrides: Partial<AuditConfig>
 ): AuditConfig {
-  return { ...base, ...fileConfig, ...cliOverrides };
+  return {
+    ...base,
+    ...fileConfig,
+    ...cliOverrides,
+    checks: {
+      ...base.checks,
+      ...fileConfig.checks,
+      ...cliOverrides.checks,
+    },
+  };
 }
 
 export async function writeDefaultConfigFile(path: string): Promise<void> {
   const template = {
-    $schema: "https://raw.githubusercontent.com/seosnap/seosnap/main/schema.json",
+    $schema: "https://raw.githubusercontent.com/anthropics/seosnap/main/schema.json",
     maxDepth: DEFAULT_CONFIG.maxDepth,
     maxPages: DEFAULT_CONFIG.maxPages,
     concurrency: DEFAULT_CONFIG.concurrency,
@@ -65,7 +81,9 @@ export async function writeDefaultConfigFile(path: string): Promise<void> {
     mode: DEFAULT_CONFIG.mode,
     maxRetries: DEFAULT_CONFIG.maxRetries,
     requestDelayMs: DEFAULT_CONFIG.requestDelayMs,
+    checks: DEFAULT_CONFIG.checks,
     failOn: DEFAULT_CONFIG.failOn,
+    formats: DEFAULT_CONFIG.formats,
     userAgent: DEFAULT_CONFIG.userAgent,
   };
   await writeFile(path, JSON.stringify(template, null, 2) + "\n", "utf-8");
