@@ -1,7 +1,7 @@
 {
   "name": "seosnap",
   "version": "1.0.0",
-  "description": "SEO, performance, security and agent readiness scanning, with fixes. Built for AI agents.",
+  "description": "Production-ready CLI for SEO, performance, accessibility, security, and AI agent readiness audits with actionable fixes.",
   "type": "module",
   "bin": {
     "seosnap": "./dist/cli.js"
@@ -9,7 +9,9 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "engines": {
     "node": ">=18.17.0"
@@ -21,6 +23,16 @@
     "prepare": "npm run build",
     "prepublishOnly": "npm run build"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahmudul-hasan-hridoy/seosnap.git"
+  },
+  "homepage": "https://github.com/mahmudul-hasan-hridoy/seosnap#readme",
+  "bugs": {
+    "url": "https://github.com/mahmudul-hasan-hridoy/seosnap/issues"
+  },
+  "author": "Mahmudul Hasan",
+  "license": "MIT",
   "keywords": [
     "seo",
     "audit",
@@ -28,12 +40,19 @@
     "cli",
     "lighthouse",
     "core-web-vitals",
+    "performance",
+    "accessibility",
     "security",
+    "robots",
+    "sitemap",
+    "technical-seo",
+    "web-audit",
+    "website-analyzer",
     "agent-readiness",
     "llm",
+    "ai",
     "ai-agents"
   ],
-  "license": "MIT",
   "dependencies": {
     "cheerio": "^1.2.0",
     "chrome-launcher": "^1.2.1",
@@ -51,5 +70,8 @@
     "@types/xml2js": "^0.4.14",
     "tsx": "^4.23.0",
     "typescript": "^6.0.3"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
